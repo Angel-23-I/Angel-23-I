@@ -8,7 +8,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/angel-david-infante-espinel-a72594266/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:angeldavid1.ie@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://konis-pizza.vercel.app"><img src="https://img.shields.io/badge/Demo-Konys%20Pizza-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo Konys Pizza"></a>
 </p>
 
 ---
